@@ -5,9 +5,9 @@ function _sghq_select() {
 
   query=${1:-}
   ghq_root=$(ghq root)
-  selected=$(ghq list --full-path | while IFS= read -r repo; do
-    [[ "$repo" == "$ghq_root"/github.com/* ]] && printf '%s\n' "$repo"
-  done | fzf --query "$query" --prompt='github > ' --height=40% --reverse) || return 0
+  selected=$(find "$ghq_root/github.com" -mindepth 3 -maxdepth 3 -name .git -type d 2>/dev/null \
+    | sed 's|/\.git$||' \
+    | fzf --query "$query" --prompt='github > ' --height=40% --reverse) || return 0
   printf '%s\n' "$selected"
 }
 
