@@ -67,6 +67,7 @@ Homebrew は宣言的に管理されており、設定から外れたパッケ�
 | ghostty |
 | raycast |
 | cursor |
+| tailscale-app |
 | font-jetbrains-mono-nerd-font |
 
 ### Home Manager — CLI ツールとユーザー設定

@@ -28,6 +28,7 @@
       "ghostty"
       "raycast"
       "cursor"
+      "tailscale-app"
     ];
 
     brews = [ ];

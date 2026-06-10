@@ -71,6 +71,7 @@ Homebrew is managed declaratively — packages removed from the config are autom
 | ghostty |
 | raycast |
 | cursor |
+| tailscale-app |
 | font-jetbrains-mono-nerd-font |
 
 ### Home Manager — CLI Tools and User Settings
