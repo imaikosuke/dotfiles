@@ -15,7 +15,7 @@
     user = username;
     onActivation = {
       upgrade = true;
-      autoUpdate = false;
+      autoUpdate = true;
       cleanup = "uninstall";
     };
     global.autoUpdate = false;
@@ -23,6 +23,7 @@
     casks = [
       "google-chrome"
       "slack"
+      "telegram"
       "obsidian"
       "ghostty"
       "raycast"

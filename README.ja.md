@@ -62,6 +62,7 @@ Homebrew は宣言的に管理されており、設定から外れたパッケ�
 |------|
 | google-chrome |
 | slack |
+| telegram |
 | obsidian |
 | ghostty |
 | raycast |

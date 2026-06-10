@@ -66,6 +66,7 @@ Homebrew is managed declaratively — packages removed from the config are autom
 |------|
 | google-chrome |
 | slack |
+| telegram |
 | obsidian |
 | ghostty |
 | raycast |
