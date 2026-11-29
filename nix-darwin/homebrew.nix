@@ -29,8 +29,13 @@
       "raycast"
       "cursor"
       "tailscale-app"
+      "codex"
     ];
 
-    brews = [ ];
+    brews = [
+      "llama.cpp"
+      "uv"
+      "whisper.cpp"
+    ];
   };
 }

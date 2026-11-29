@@ -12,6 +12,8 @@
   home.stateVersion = "25.11";
 
   home.sessionPath = [
+    "/Users/${username}/.local/bin"
+    "/Applications/Obsidian.app/Contents/MacOS"
     "/Applications/Cursor.app/Contents/Resources/app/bin"
   ];
 
@@ -61,6 +63,12 @@
     mise = {
       enable = true;
       enableZshIntegration = true;
+      globalConfig = {
+        tools = {
+          node = "24.22.2";
+          pnpm = "12.18.0";
+        };
+      };
     };
 
     starship = {
