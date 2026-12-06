@@ -27,7 +27,8 @@
       "obsidian"
       "ghostty"
       "raycast"
-      "cursor"
+      "grok-build-app"
+      "visual-studio-code"
       "tailscale-app"
       "codex"
     ];
